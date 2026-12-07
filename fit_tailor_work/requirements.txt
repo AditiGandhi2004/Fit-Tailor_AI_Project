@@ -1,0 +1,10 @@
+Flask>=3.0,<4
+python-dotenv>=1.0
+cryptography>=42.0
+requests>=2.31
+razorpay>=1.4
+opencv-python-headless>=4.9
+numpy>=1.26
+Pillow>=10.0
+Flask-Limiter>=3.8
+google-genai>=1.0
